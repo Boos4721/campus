@@ -1,0 +1,13 @@
+{
+  "name": "昨日坤园",
+  "short_name": "昨日坤园",
+  "description": "今日校园模拟器 - 仅供学习参考",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#3250E6",
+  "theme_color": "#3250E6",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
