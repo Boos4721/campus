@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3250E6"/><stop offset="100%" stop-color="#1a33b3"/></linearGradient></defs>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2f9bff"/><stop offset="100%" stop-color="#1769e8"/></linearGradient></defs>
 <rect width="180" height="180" rx="36" fill="url(#bg)"/>
-<text x="90" y="95" text-anchor="middle" fill="#fff" font-size="70" font-weight="bold" font-family="sans-serif">坤</text>
-<text x="90" y="140" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="24" font-family="sans-serif">昨日坤园</text>
+<text x="90" y="105" text-anchor="middle" fill="#fff" font-size="72" font-weight="bold" font-family="PingFang SC, sans-serif">今</text>
+<text x="90" y="142" text-anchor="middle" fill="rgba(255,255,255,0.82)" font-size="22" font-family="PingFang SC, sans-serif">今日校园</text>
 </svg>
